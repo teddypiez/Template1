@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>/*<!--what you want ur site name to be-->*/</title>
+<link rel="shortcut icon" type="image/x-icon" href=""/> <!--image address of ur favicon goes inside of the quotation marks-->
+<style>
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+body {
+  font-family: 'Comic Neue', sans-serif;
+  font-size: 15px;
+  background: /*<!--add hex code for colour of background incase image doesn't load-->*/; background-image: url/*<!--add image adress here inside the apostrephes-->*/(''); background-repeat: repeat;
+  color: /*<!--add hex code for text colour here-->*/;
+  margin: 0; 
+  width: 100%;
+}
+
+a {
+  color: /*<!--add hex code for link colour here-->*/;
+  text-decoration: none;
+}
+
+.content-wrap {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1em 0;
+  box-sizing: border-box;
+}
+
+header {
+  background: transparent;
+  padding: 1em;
+  text-align: center;
+}
+
+nav {
+  background: /*<!--add hex code for text box colour here-->*/; 
+  text-align: center;
+  padding: 0.5em;
+}
+
+nav a {
+  color: /*<!--add hex code for nav text colour here-->*/;
+  text-decoration: none;
+  margin: 0 0.5em;
+}
+
+footer {
+  background: transparent;
+  padding: 1em;
+  text-align: center;
+}
+
+.layout {
+  display: flex;
+  gap: 1em;
+  box-sizing: border-box;
+  justify-content: center;  /* <-- center the columns horizontally */
+  max-width: 100%;          /* ensure it fits inside .content-wrap */
+}
+
+aside, main {
+  padding: 16px; 
+  border: 0px solid #ccc;
+  min-height: 300px;
+  box-sizing: border-box;
+}
+
+.left  { flex: 0 0 20%; background: /*<!--add hex code for text box colour here-->*/>; }
+.main  { flex: 0 0 60%; background: /*<!--add hex code for text box colour here-->*/; }
+.right { flex: 0 0 20%; background: /*<!--add hex code for text box colour here-->*/; }
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+  .left, .main, .right {
+    flex: 1 1 100%;
+  }
+}
+</style>
+</head>
+<body>
+  <header>
+  <!--image address of ur header goes inside of the quotation marks-->  <img src="" alt="Header Image" width="1500" height="250">
+  </header>
+  <nav><a href="#">home</a> | <a href="#">about me</a> | <a href="#">buttons</a> | <a href="#">media recs</a></nav> /*<!--feel free to change nav titles, also you would link the page address of whatever ur linking to where the # are-->*/  
+<div class="content-wrap">
+  <div class="layout">
+    <aside class="left">left sidebar content</aside>
+    <main class="main">main content</main>
+    <aside class="right">right sidebar content</aside>
+  </div>
+</div>
+    <footer></footer>
+  </div>
+</body>
+</html>
